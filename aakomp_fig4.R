@@ -8,7 +8,7 @@ library(readr)
 hap1_hap2 <- read_delim("aakomp_fig4.tsv", 
                         delim = "\t", escape_double = FALSE, 
                         trim_ws = TRUE)
-hap1_hap2$N50 <- as.numeric(hap1_hap2$N50)
+hap1_hap2$N50 <- as.numeric(hap1_hap2$N50) / 1e6
 hap1_hap2$sample_id <- seq_len(nrow(hap1_hap2))
 
 df_subset <- hap1_hap2[, c("sample_id", "RAM_GB", "Time_Minutes", "aaKomp_score", "N50")]

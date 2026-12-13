@@ -35,7 +35,7 @@ p_run_time <- ggplot(data_long_time, aes(x = Metric, y = Value)) +
   coord_cartesian(clip = "off") 
 
 
-run_ram <- read.delim("aakomp_fig2a.tsv") %>%
+run_ram <- read.delim("aakomp_fig2b.tsv") %>%
   rename(compleasm = Compleasm)
 data_ram <- run_ram
 
