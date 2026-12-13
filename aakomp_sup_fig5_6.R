@@ -3,7 +3,7 @@ library(ggplot2)
 library(cowplot)
 library(ggrepel)
 
-df <- read_delim("aakomp_sup_fig6_7.tsv", 
+df <- read_delim("aakomp_sup_fig5_6.tsv", 
                  delim = "\t", escape_double = FALSE, 
                  trim_ws = TRUE)
 

@@ -7,7 +7,6 @@ library(cowplot)
 breakpoints <- read_delim("aakomp_sup_fig3.tsv", 
                           delim = "\t", escape_double = FALSE, 
                           trim_ws = TRUE)
-breakpoints <- head(breakpoints, -1)
 gs_corr <- breakpoints
 
 gs_corr$recip_amn <- gs_corr$aaKomp
